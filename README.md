@@ -12,7 +12,7 @@
 
 | Feature      | Specification                                                          |
 | ------------ | ---------------------------------------------------------------------- |
-| 🧩 MCU       | STM32H747XIH6                                                          |
+| 🧩 MCU       | [STM32H747XIH6](https://www.st.com/resource/en/datasheet/stm32h747ag.pdf)                                                          |
 | 🔵 Core M7   | Arm® Cortex®-M7, 32-bit, up to 480 MHz, double-precision FPU, L1 cache |
 | 🟢 Core M4   | Arm® Cortex®-M4, 32-bit, up to 240 MHz, FPU                            |
 | ⚙️ DSP       | Full DSP instruction set                                               |
@@ -36,7 +36,7 @@
 | Component      | Specification                   |
 | -------------- | ------------------------------- |
 | 🧠 STM32H747XI | 2 MB Flash / 1 MB RAM           |
-| ⚡ NOR Flash    | AT25SF128A-MHB-T — 16 MB (QSPI) |
+| ⚡ NOR Flash    | [AT25SF128A-MHB-T](https://www.mouser.es/datasheet/3/1166/1/REN_AT25SF128A-168P_DST_20241112.pdf) — 16 MB (QSPI) |
 | 🧩 SDRAM       | AS4C4M16SA — 8 MB               |
 
 ---
